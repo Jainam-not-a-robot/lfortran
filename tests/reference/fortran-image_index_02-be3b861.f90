@@ -111,7 +111,7 @@ interface
 end interface
 
 type(__module_prif_prif_team_type) function lcompilers_prif_get_team()
-    call __module_prif_prif_get_team(lcompilers_prif_get_team)
+    call __module_prif_prif_get_team(team=lcompilers_prif_get_team)
 end function lcompilers_prif_get_team
 
 integer(4) function lcompilers_prif_image_index_with_team(coarray_handle, sub, team)
